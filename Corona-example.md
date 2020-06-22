@@ -69,6 +69,7 @@ Now, since we have the data we want in the DataTable object, we are going to cre
 //first we need to connect to the SharePoint online site
 //Here I use the main.Connect method, but you could also use the SPCoder's Explorer window for this.
 //The third and the fourth parameters of the main.Connect method are username and password. It is possible to write those values in clear text, but here I use the SPCoder's encryption mechanism.
+//ENCRYPTEDUSERNAME and ENCRYPTEDPASSWORD have been created using "Crypto helper" window
 
 string myUsername = main.Decrypt("ENCRYPTEDUSERNAME");
 string myPassword = main.Decrypt("ENCRYPTEDPASSWORD");
