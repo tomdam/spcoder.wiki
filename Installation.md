@@ -1,4 +1,6 @@
-SPCoder application does not need to be installed on a machine in order to run. You can download the [zip package](https://spcoder.com/releases/SPCoder%20latest.zip) from Github repository, extract it to a folder (e.g. C:\SPCoder) and run the SPCoder.exe
+SPCoder application does not need to be installed on a machine. You can download the [zip package](https://spcoder.com/releases/SPCoder%20latest.zip), unblock it, extract it to a folder (e.g. C:\SPCoder) and run the SPCoder.exe
+
+![Unblock](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/unblock.PNG)
 
 ### Build from source
 You can also build application from source code with following steps:
