@@ -1,4 +1,4 @@
-SPCoder application does not need to be installed on a machine. You can download the [zip package](https://spcoder.com/releases/SPCoder%20latest.zip), unblock it, extract it to a folder (e.g. C:\SPCoder) and run the SPCoder.exe
+SPCoder application does not need to be installed on a machine. You can download the [zip package](https://spcoder.com/releases/SPCoder%20latest.zip), unblock it, extract its content to a folder (e.g. C:\SPCoder) and run the SPCoder.exe
 
 ![Unblock](https://raw.githubusercontent.com/tomdam/spcoderdocs/master/imgs/unblock.PNG)
 
